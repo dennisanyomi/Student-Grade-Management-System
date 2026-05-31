@@ -1,6 +1,4 @@
-====================================================
-  GRADE MANAGEMENT SYSTEM — README
-====================================================
+
 
 DESCRIPTION
 -----------
@@ -15,12 +13,10 @@ FILES
 -----
   main.cpp       — Full source code (single file)
   README.txt     — This file
-  Report.docx    — Project report (2-3 pages)
-
 
 COMPILATION
 -----------
-Using g++ (Linux / macOS / Windows with MinGW):
+Using g++ :
 
   g++ -o grades main.cpp -lm
 
@@ -30,8 +26,8 @@ Or with a C++11 flag for safety:
 
 Then run:
 
-  ./grades          (Linux / macOS)
-  grades.exe        (Windows)
+  ./grades        
+  grades.exe       
 
 
 MENU OPTIONS
@@ -62,30 +58,5 @@ POINTER USAGE (4 ways)
   4. Pointer swap function for all fields (swapStudents)
 
 
-FUNCTIONS BEYOND main()
-------------------------
-  inputStudents, computeGrades, displayReport,
-  displayStatistics, searchByID, assignGrade,
-  searchMenu, swapStudents, sortByTotal, displayMenu
-  (10 total — exceeds the required 6)
 
 
-CONSTRAINTS
------------
-  - No STL containers (no vector, list, map, etc.)
-  - Parallel arrays + raw char arrays for strings
-  - Max 30 students enforced at runtime
-
-
-NOTES
------
-  - Run option 2 (Compute Grades) before options 3 or 4
-    so totals and letter grades are up to date.
-  - Scores outside valid ranges are re-prompted
-    automatically during input.
-
-
-AUTHOR
-------
-  Grade Management System — C++ Console Application
-====================================================
